@@ -1,0 +1,107 @@
+<!-- about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Enugu Provisions - Your trusted provision shop in Enugu State since 2020. Quality products, fast delivery, and excellent customer service.">
+    <meta name="keywords" content="about Enugu Provisions, provision shop Enugu, who we are">
+    <title>About - Neche's Provisions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🛒 Neche's Provisions</h1>
+            </div>
+            <nav id="nav">
+                <ul id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="dark-mode-toggle" class="icon-btn" title="Toggle Dark Mode">🌙</button>
+                <button id="cart-btn" class="icon-btn" title="View Cart">
+                    🛒 <span id="cart-count">0</span>
+                </button>
+                <a href="https://wa.me/2347076798989?text=Hello%20Enugu%20Provisions!%20I%20want%20to%20place%20an%20order." class="whatsapp-btn" target="_blank">💬 Chat</a>
+                <button id="hamburger" class="hamburger">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>About Neche's Provisions</h1>
+            <p>Your trusted partner in quality provisions</p>
+        </div>
+    </section>
+
+    <section class="about-content">
+        <div class="container">
+            <div class="about-text">
+                <h2>Who Am I Are</h2>
+                <p>Neche's Provisions is a leading provision shop based in Enugu State, Nigeria. Since my establishment in 2023, I have been committed to providing quality provisions at affordable prices to my valued customers across Enugu and beyond.</p>
+                
+                <h2>My Mission</h2>
+                <p>To be the most reliable and customer-focused provision shop in Enugu State, offering fresh products, competitive prices, and exceptional service that exceeds expectations.</p>
+                
+                <h2>What I Offer</h2>
+                <ul class="about-list">
+                    <li>✅ Wide range of provisions: biscuits, sweets, tissue, Indomie, drinks, and more</li>
+                    <li>✅ Single packs and full cartons available</li>
+                    <li>✅ Competitive wholesale and retail prices</li>
+                    <li>✅ Fast and reliable delivery within Enugu</li>
+                    <li>✅ Quality assurance on all products</li>
+                    <li>✅ Friendly and responsive customer service</li>
+                </ul>
+                
+                <h2>My Location</h2>
+                <p>📍 <strong>Enugu State, Nigeria</strong></p>
+                <p>We proudly serve customers across Enugu metropolis and surrounding areas. Contact me via WhatsApp for delivery inquiries.</p>
+                
+                <h2>Why Choose Me?</h2>
+                <p>With years of experience in the provision industry, I understand what my customers need. I source my products from trusted suppliers, ensuring you always get fresh and quality items. My customer-first approach means we're always ready to go the extra mile to ensure your satisfaction.</p>
+                
+                <div class="cta-center">
+                    <a href="products.html" class="cta-btn">Shop Now</a>
+                    <a href="contact.html" class="cta-btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Neche's Provisions. All Rights Reserved. | Enugu State, Nigeria</p>
+            <p>Built with ❤️ for quality and service</p>
+        </div>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: ₦<span id="cart-total">0</span></strong>
+            </div>
+            <div class="cart-actions">
+                <button id="clear-cart" class="btn-danger">Clear Cart</button>
+                <a href="https://wa.me/2347076798989" id="checkout-whatsapp" class="cta-btn" target="_blank">Checkout via WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

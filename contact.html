@@ -1,0 +1,126 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Enugu Provisions. Get in touch via WhatsApp, phone or visit us in Enugu State. We're here to serve you.">
+    <meta name="keywords" content="contact Enugu Provisions, WhatsApp order, provision shop contact">
+    <title>Contact - Neche's Provisions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🛒 Neche's Provisions</h1>
+            </div>
+            <nav id="nav">
+                <ul id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="dark-mode-toggle" class="icon-btn" title="Toggle Dark Mode">🌙</button>
+                <button id="cart-btn" class="icon-btn" title="View Cart">
+                    🛒 <span id="cart-count">0</span>
+                </button>
+                <a href="https://wa.me/2347076798989?text=Hello%20Enugu%20Provisions!%20I%20want%20to%20place%20an%20order." class="whatsapp-btn" target="_blank">💬 Chat</a>
+                <button id="hamburger" class="hamburger">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Me</h1>
+            <p>I'm here to help you</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <div class="contact-item">
+                        <h3>📞 Phone/WhatsApp</h3>
+                        <p><a href="https://wa.me/2347076798989" target="_blank">+234 707 679 8989</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📍 Location</h3>
+                        <p>Enugu State, Nigeria</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>⏰ Business Hours</h3>
+                        <p>Tuesday: 10:00 AM - 6:00 PM</p>
+                        <p>Wednesday: 10:00 AM - 6:00 PM</p>
+                        <p>Thursday: 10:00 AM - 6:00 PM</p>
+                        <p>Friday: 10:00 AM - 6:00 PM</p>
+                        <p>Saturday: 10:00 AM - 6:00 PM</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>💬 Quick Order</h3>
+                        <a href="https://wa.me/2347076798989?text=Hello%20Enugu%20Provisions!%20I%20want%20to%20place%20an%20order." class="cta-btn" target="_blank">Order via WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h2>Send Me a Message</h2>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Your Phone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Neche's Provisions. All Rights Reserved. | Enugu State, Nigeria</p>
+            <p>Built with ❤️ for quality and service</p>
+        </div>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: ₦<span id="cart-total">0</span></strong>
+            </div>
+            <div class="cart-actions">
+                <button id="clear-cart" class="btn-danger">Clear Cart</button>
+                <a href="https://wa.me/2347076798989" id="checkout-whatsapp" class="cta-btn" target="_blank">Checkout via WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
